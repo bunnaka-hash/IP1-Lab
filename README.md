@@ -20,7 +20,9 @@ Work through the TODOs in this order:
 
 You are done when `npm test` passes (15 tests) and `npm run check` shows no errors.
 The last App test ("keeps my bookings after a reload") is the bonus.
-# Explain It
+
+## Student: Pen Bunnaka
+## ID: e20230757
 
 **1. In EventList, what goes wrong if you use the array index as `:key` and the list gets filtered while a card has local state (for example an open details panel)?**
 
